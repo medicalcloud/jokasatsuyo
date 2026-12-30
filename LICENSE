@@ -1,0 +1,43 @@
+女科撮要（薛己）原文
+Copyright (c) 2026 Hideaki Takata
+
+1. 古典の文（Classical texts）
+
+薛己『女科撮要』の本文、挿入した四庫全書提要、照合に用いた電子テキストの文は、
+パブリックドメインである。
+
+The classical texts (Xue Ji's Nüke cuoyao, the Siku quanshu abstract
+added to it, and the transcriptions used for collation) are in the public domain.
+
+2. このプロジェクトで新しく書いたもの（New material）
+
+校異・校訂・挿入の注の説明、補った部分の句読点、YAML の情報など、
+このプロジェクトで（LLM〔Claude〕を使って）新しく作成したものは、
+クリエイティブ・コモンズ 表示-継承 4.0 国際 ライセンス（CC BY-SA 4.0）で提供する。
+
+Textual notes, punctuation of the supplemented passages, metadata, and
+other material newly created for this project (with the help of an LLM,
+Claude) are licensed under the Creative Commons Attribution-ShareAlike
+4.0 International License (CC BY-SA 4.0).
+
+  https://creativecommons.org/licenses/by-sa/4.0/
+  https://creativecommons.org/licenses/by-sa/4.0/legalcode （法的な条文 / legal code）
+
+利用するときは、出典として次を示すこと。
+When using this material, please give attribution as follows:
+
+  女科撮要（薛己）原文（Hideaki Takata）
+  https://github.com/medicalcloud/jokasatsuyo
+
+改変したものを配布するときは、同じ CC BY-SA 4.0（またはその互換ライセンス）で提供すること。
+If you remix, transform, or build upon the material, you must distribute
+your contributions under the same license (CC BY-SA 4.0) or a compatible one.
+
+3. 免責（Disclaimer）
+
+注釈の説明は LLM を使って作成したものであり、誤りがありうる。
+医療上の判断の根拠にはしないこと。本資料は無保証で提供する。
+
+The notes were produced with the help of an LLM and may contain errors.
+They are not medical advice. This material is provided "as is", without
+warranty of any kind.

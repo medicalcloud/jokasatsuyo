@@ -1,0 +1,22 @@
+title: 女科撮要 原文
+description: 明の薛己『女科撮要』の原文（電子テキストを照合して訂正し、四庫全書提要を補ったもの）と、校異・校訂・挿入の注（全178単位）。訳はまだない
+lang: ja
+has_ja: false
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
