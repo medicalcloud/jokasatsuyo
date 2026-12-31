@@ -77,7 +77,7 @@ NN/             巻（00 四庫全書提要・前序、01 巻上、02 巻下）
 - 四庫全書文淵閣本『薛氏医案』の提要（乾隆44年、紀昀ら）を、00 の初めに補った。『薛氏医案』77巻全体の提要で、女科撮要だけのものではないが、出所を示して入れた（Kanripo の電子テキストによる。句読点はこのプロジェクトで付けた）。
 - 殆知閣の電子テキストの巻頭にある目録は、本文の見出しをそのまま並べたもので（見出しの落ちた字まで同じ）、電子テキストで作った目次とみて入れなかった。底本・四庫本に目録はない。
 
-### 訂正（校訂、13か所）
+### 訂正（校訂、20か所）
 
 - 文意・用語・方名から底本の誤りが明らかな所を、四庫本によって改めた（「此未傳寒中」→「末傳寒中」、「咳中若有一核」→「喉中」、「卒然制痛」→「掣痛」、「當歸大黃湯」→「當歸六黃湯」、「金生白朮散」→「全生白朮散」、「等份」→「等分」など）。
 - 左金丸の別名「四今丸」は、両系統とも同じだが、方名「回令丸」の明らかな誤りとして改めた。
@@ -87,7 +87,7 @@ NN/             巻（00 四庫全書提要・前序、01 巻上、02 巻下）
 
 - **四庫本**：四庫全書文淵閣本『薛氏医案』巻三・巻四（漢籍リポジトリ Kanripo KR3e0070 の電子テキスト）。Wikisource の「薛氏醫案 (四庫全書本)」巻三・巻四と、殆知閣の『薛氏医案』巻三・巻四も同じ版の電子テキストで、全文を照合に使った（どれか一つだけが違う所は、その電子テキストの入力の誤りとみて校異に記していない）。
 - **殆知閣本・Wikisource**：殆知閣と zh.wikisource の『女科撮要』（底本と同じ系統の電子テキスト）。全文を照合した。底本との違いは、ほとんどがこれらの欠字と機械的な語句の変換の跡で、校異に記したのは2件。
-- **校異**：275件（四庫本との違い 273件、殆知閣・Wikisource との違い 2件）。字体・異体字・句読点だけの違いは記していない。
+- **校異**：265件（四庫本との違い 263件、殆知閣・Wikisource との違い 2件）。字体・異体字・句読点だけの違いは記していない。
 - 照合はすべて電子テキストどうしで行った。刊本（嘉靖本・承応本など）の画像との照合はまだしていない。
 
 ## 近代以降の部分
@@ -104,4 +104,4 @@ NN/             巻（00 四庫全書提要・前序、01 巻上、02 巻下）
 
 ## English summary
 
-Structured edition of the *Nüke cuoyao* (*Essentials of Gynecology*, Ming dynasty, 2 juan) by Xue Ji, covering menstrual disorders, vaginal discharge, breast abscesses and sores (juan 1), and pregnancy, childbirth and postpartum diseases (juan 2), each section consisting of a discourse and case records, with an appendix of formulas for each juan. It is based on the Zhongyi jicheng transcription (corrected against the Jiajing 1546 and Japanese 1654 editions) and divided into 178 units. The text was collated in full against three transcriptions of the Siku quanshu edition of *Xueshi yi'an* (juan 3–4) and two other transcriptions of the same line as the base text. Where the two lines of transmission disagree, the base text is kept and the other reading is recorded. Textual notes record 13 emendations, 1 supplement (the Siku abstract) and 275 variants. The printed editions have not yet been checked against images. A Japanese translation of all units is included; there is no English translation yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes and the translation were produced with the help of an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Nüke cuoyao* (*Essentials of Gynecology*, Ming dynasty, 2 juan) by Xue Ji, covering menstrual disorders, vaginal discharge, breast abscesses and sores (juan 1), and pregnancy, childbirth and postpartum diseases (juan 2), each section consisting of a discourse and case records, with an appendix of formulas for each juan. It is based on the Zhongyi jicheng transcription (corrected against the Jiajing 1546 and Japanese 1654 editions) and divided into 178 units. The text was collated in full against three transcriptions of the Siku quanshu edition of *Xueshi yi'an* (juan 3–4) and two other transcriptions of the same line as the base text. Where the two lines of transmission disagree, the base text is kept and the other reading is recorded. Textual notes record 20 emendations, 1 supplement (the Siku abstract) and 265 variants. The printed editions have not yet been checked against images. A Japanese translation of all units is included; there is no English translation yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes and the translation were produced with the help of an LLM and may contain errors; they are not medical advice.
