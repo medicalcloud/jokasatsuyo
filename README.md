@@ -1,8 +1,8 @@
-# 女科撮要 原文
+# 女科撮要 原文・日本語訳
 
 明の薛己（字は新甫、号は立斎）の『女科撮要』2巻の原文を、論・治験・方ごとの小さな単位に分け、資料間の異同（校異）・校訂・挿入の注を付けて、人にも機械にも読みやすい形にしたもの。巻上は月経・帯下・乳癰・瘡などの婦人の病、巻下は保胎・小産・保産と産後の病を扱い、各篇は論と治験（医案）からなり、巻ごとに附方（附方並注）がある。家居医録の一つとして刊行され（范慶の前序は嘉靖戊申〔1548〕）、『薛氏医案』にも収められている（四庫全書本では巻三・巻四）。
 
-いまあるのは原文と注だけで、**日本語訳・英訳・解説はまだない**。原文の句読点は底本（電子テキスト）のもので、このプロジェクトではまだ句読点を付け直していない（YAML の `punctuated: false`）。
+全178単位に、原文と注、日本語訳（原文の訳）がある。**英訳・解説はまだない**。原文の句読点は底本（電子テキスト）のもので、このプロジェクトではまだ句読点を付け直していない（YAML の `punctuated: false`）。
 
 ## 構成
 
@@ -11,6 +11,7 @@ index.md        巻の一覧
 NN/             巻（00 四庫全書提要・前序、01 巻上、02 巻下）
   index.md      単位の一覧
   NNN.md        原文＋校異・校訂・注釈
+  NNN.ja.md     日本語訳：原文の訳
 ```
 
 - 00 四庫全書提要・前序：底本にないので補った四庫全書『薛氏医案』の提要と、范慶の前序。01 巻上：経候不調〜陰瘡の15篇と附方並注。02 巻下：保胎〜産後瀉痢の15篇と附方並注。
@@ -35,12 +36,23 @@ NN/             巻（00 四庫全書提要・前序、01 巻上、02 巻下）
 | title | 単位の題 |
 | punctuated | このプロジェクトで句読点を付け直したか（いまはすべて false） |
 
+訳のファイル（`.ja.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
+
 ### 校異・校訂・注釈の書き方
 
 - 【校訂】（校N）：底本の字句を改めた所。改めた字句、底本の字句、根拠の資料と理由を書いた。N は校訂の通し番号。
 - 【挿入】（補N）：底本にない字句・段を、ほかの資料から補った所。補った字句の初めと終わり、字数、出典、理由を書いた。
 - 【校異】：資料の字句が底本と違うが、改めなかった所。底本の字句を「…[底本の字]…」の形で前後の字とともに示し（空の [ ] は資料にだけある字句の位置）、資料の字句を挙げた。資料の字句は、その資料の字体のまま（新字体にして）示す。長い字句は初めと終わりと字数だけを示した。
 - 資料の名：「四庫本（Kanripo・Wikisource・殆知閣）」は四庫全書文淵閣本『薛氏医案』の3つの電子テキスト（下の「照合した資料」）。同じ読みのものをまとめて書いた。「殆知閣・Wikisource」は底本と同じ系統の電子テキスト『女科撮要』。
+
+### 訳の書き方
+
+- 原文をすべて訳した（補った提要、前序を含む）。訳は直訳を基本とし、補った語や語釈は（ ）に入れた。方の単位の薬味と分量の段は原文のまま写し、作り方・飲み方の文は訳した。
+- 段落は原文の段落に合わせた。方の単位では、方名、主治の文、薬味の段、その後の「上水煎服」などの文を分けた。
+- 術語は漢字で残した。方名は原文の字のまま（「補中益気」を「補中益気湯」と補わない）。
+- 【校訂】【挿入】は訳の段落の終わりに〔 〕で示した。【校異】は意味の変わるもの（字句・分量の違いなど）だけ〔四庫本は…に作る〕の形で示した。薬の並びの違い、字体・通用の字の違い、「上／右」の違い、四庫本が略した部分は訳に示していない。
+- 原文の疑わしい所も、訳は原文のままとし、〔 〕で断った（膠艾湯の「以水服一銭」など）。底本の句読点のままでは意が通りにくい所は、意をとって訳し、〔 〕で断った。
+- 訳語と表記は、傷寒論・金匱要略・内科摘要などと同じ方針である。
 
 ## 底本と、本文の補い・訂正
 
@@ -86,10 +98,10 @@ NN/             巻（00 四庫全書提要・前序、01 巻上、02 巻下）
 
 - **古典の文**（薛己『女科撮要』の本文、補った四庫全書提要、照合に用いた電子テキストの文）：パブリックドメイン。電子テキストは中醫笈成・Kanripo・殆知閣・Wikisource による。
 - 底本の句読点と段落の切り方は、電子テキストの編者（現代）によるものである。
-- **このプロジェクトで新しく書いたもの**（校異・校訂・挿入の注の説明、補った部分の句読点、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
+- **このプロジェクトで新しく書いたもの**（日本語訳、校異・校訂・挿入の注の説明、補った部分の句読点、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
 
 ---
 
 ## English summary
 
-Structured edition of the *Nüke cuoyao* (*Essentials of Gynecology*, Ming dynasty, 2 juan) by Xue Ji, covering menstrual disorders, vaginal discharge, breast abscesses and sores (juan 1), and pregnancy, childbirth and postpartum diseases (juan 2), each section consisting of a discourse and case records, with an appendix of formulas for each juan. It is based on the Zhongyi jicheng transcription (corrected against the Jiajing 1546 and Japanese 1654 editions) and divided into 178 units. The text was collated in full against three transcriptions of the Siku quanshu edition of *Xueshi yi'an* (juan 3–4) and two other transcriptions of the same line as the base text. Where the two lines of transmission disagree, the base text is kept and the other reading is recorded. Textual notes record 13 emendations, 1 supplement (the Siku abstract) and 275 variants. The printed editions have not yet been checked against images. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Nüke cuoyao* (*Essentials of Gynecology*, Ming dynasty, 2 juan) by Xue Ji, covering menstrual disorders, vaginal discharge, breast abscesses and sores (juan 1), and pregnancy, childbirth and postpartum diseases (juan 2), each section consisting of a discourse and case records, with an appendix of formulas for each juan. It is based on the Zhongyi jicheng transcription (corrected against the Jiajing 1546 and Japanese 1654 editions) and divided into 178 units. The text was collated in full against three transcriptions of the Siku quanshu edition of *Xueshi yi'an* (juan 3–4) and two other transcriptions of the same line as the base text. Where the two lines of transmission disagree, the base text is kept and the other reading is recorded. Textual notes record 13 emendations, 1 supplement (the Siku abstract) and 275 variants. The printed editions have not yet been checked against images. A Japanese translation of all units is included; there is no English translation yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes and the translation were produced with the help of an LLM and may contain errors; they are not medical advice.
